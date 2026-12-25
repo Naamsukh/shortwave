@@ -5,7 +5,8 @@ Built to run several experimental channels side by side and find out which ones 
 
 ## Status
 
-Research phase. No pipeline code yet.
+Research is done and waiting for approval. No pipeline code yet.
+Start with [docs/research-report.md](docs/research-report.md).
 
 ## Where things are
 
