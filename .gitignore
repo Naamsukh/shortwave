@@ -1,0 +1,19 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+client_secret*.json
+token*.json
+credentials*.json
+
+# generated media and caches
+output/
+*.mp4
+*.mov
+*.wav
+*.mp3
+node_modules/
+__pycache__/
+.venv/
+.DS_Store
